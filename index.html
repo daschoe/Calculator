@@ -11,24 +11,25 @@
     <div id="calculator">
         <div id="display">0</div>
         <div id="buttons">
-            <button class="util">CLEAR</button>
-            <button class="util">DELETE</button>
-            <button class="number">7</button>
-            <button class="number">8</button>
-            <button class="number">9</button>
-            <button class="operator">+</button>
-            <button class="number">4</button>
-            <button class="number">5</button>
-            <button class="number">6</button>
-            <button class="operator">-</button>
-            <button class="number">1</button>
-            <button class="number">2</button>
-            <button class="number">3</button>
-            <button class="operator">*</button>
-            <button class="sign">+/-</button>
-            <button class="number">0</button>
-            <button class="dot">.</button>
-            <button class="operator">/</button>
+            <button class="util" onclick="clearDisplay()">CLEAR</button>
+            <button class="util" onclick="del()">DELETE</button>
+            <button class="number" onclick='appendDisplay("7")'>7</button>
+            <button class="number" onclick='appendDisplay("8")'>8</button>
+            <button class="number" onclick='appendDisplay("9")'>9</button>
+            <button class="operator" onclick="setOperation('+')">+</button>
+            <button class="number" onclick='appendDisplay("4")'>4</button>
+            <button class="number" onclick='appendDisplay("5")'>5</button>
+            <button class="number" onclick='appendDisplay("6")'>6</button>
+            <button class="operator" onclick="setOperation('-')">-</button>
+            <button class="number" onclick='appendDisplay("1")'>1</button>
+            <button class="number" onclick='appendDisplay("2")'>2</button>
+            <button class="number" onclick='appendDisplay("3")'>3</button>
+            <button class="operator" onclick="setOperation('*')">*</button>
+            <button class="sign" onclick="toggleSign()">+/-</button>
+            <button class="number" onclick='appendDisplay("0")'>0</button>
+            <button class="dot" onclick="dot()">.</button>
+            <button class="operator" onclick="setOperation('/')">/</button>
+            <button class="equal" onclick="operate()">=</button>
         </div>
     </div>
 </body>
