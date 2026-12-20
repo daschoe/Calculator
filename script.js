@@ -126,3 +126,43 @@ function del(){
         display.textContent = display.textContent.split('').slice(0, display.textContent.length-1).join('');
     }
 }
+
+// Keyboard support
+document.addEventListener("keydown", function (event) {
+    console.log(event.key);
+    switch (event.key){
+        case "1":
+        case "2":
+        case "3":
+        case "4":
+        case "5":
+        case "6":
+        case "7":
+        case "8":
+        case "9":
+        case "0":
+            appendDisplay(event.key);
+            break;
+        case "+":
+        case "-":
+        case "*":
+        case "/":
+            setOperation(event.key);
+            break;
+        case ".":
+        case ",":
+            dot();
+            break;
+        case "Backspace":
+            del();
+            break;
+        case "Delete":
+            clearDisplay();
+            break;
+        case "Enter":
+        case "=":
+            operate();
+            break;
+        
+    }
+});
